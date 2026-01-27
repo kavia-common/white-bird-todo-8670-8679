@@ -1,0 +1,4 @@
+{
+    "command": "npm install",
+    "working_directory": "/tmp/kavia/workspace/code-generation/white-bird-todo-8670-8679/white_bird_frontend"
+}
